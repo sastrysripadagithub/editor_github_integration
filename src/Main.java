@@ -5,8 +5,8 @@ public class Main {
         System.out.println("Hello world!");
 
         int max = 0;
-        int a = 42;
-        int b = 11;
+        int a = -4;
+        int b = -11;
         int c = 8;
 
         if(a>b && a>c)
