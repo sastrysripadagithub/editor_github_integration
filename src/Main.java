@@ -15,6 +15,6 @@ public class Main {
             max=b;
         } else
             max=c;
-        System.out.println("Max Value found on 15-Aug is:: " + max);
+        System.out.println("Max Value found on 15-Aug-2025 is:: " + max);
     }
 }
